@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+  ════════════════════════════════════════════════════════════════
+    DEGOVEMA AUTOTECH — index.html
+    Nigeria's Premier CNG Financing & Conversion Company
+
+    HOW THIS FILE IS ORGANISED:
+    Every section is wrapped in clear comment blocks so you can
+    jump straight to what you need to edit.
+
+    LINKED FILES (must all be in the SAME folder):
+      style.css  → All visual design & layout
+      script.js  → All interactive behaviour
+      logo.svg   → Brand logo (SVG vector)
+
+    TO FIND ANYTHING QUICKLY:
+      Press Ctrl+F and search for the section name, e.g. "HERO"
+  ════════════════════════════════════════════════════════════════
+  -->
+
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ═══ SEO: Page title shown in browser tab & Google results ═══
+       To change: edit the text between the <title> tags          -->
+  <title>Degovema Autotech | CNG Financing & Conversion — Nigeria</title>
+
+  <!-- ═══ SEO: Description shown in Google search snippets ═══ -->
+  <meta name="description" content="Degovema Autotech delivers expert CNG vehicle conversion and flexible financing across Nigeria. Convert now, pay later. Save 40–80% on fuel. 24/7 supply, bi-fuel systems, fleet solutions."/>
+
+  <!-- ═══ SEO: Keywords (helps search engines categorise the page) ═══ -->
+  <meta name="keywords" content="CNG financing Nigeria, CNG conversion, compressed natural gas, vehicle conversion, buy now pay later fuel, bi-fuel vehicle Nigeria, CNG financing Abuja Lagos"/>
+
+  <!-- ═══ STYLESHEET ═══ -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- ═══ GOOGLE FONTS ═══
+       Bebas Neue  = bold industrial display font for headlines
+       Outfit      = clean modern font for body text
+       To swap fonts: replace names here AND update --font-head
+       and --font-body in the :root block of style.css           -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════════
+       TOP BAR
+       The very slim strip above the navbar.
+       To hide it: add display:none to .topbar in style.css
+       To change text or links: edit the <span> and <a> tags
+  ════════════════════════════════════════════════════════════════ -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>📞 &nbsp;<a href="tel:+2349016551024">+234 901 655 1024</a></span>
+      <span class="topbar-divider">|</span>
+      <span>✉️ &nbsp;<a href="mailto:info@degovemaautotech.ng">info@degovemaautotech.ng</a></span>
+      <span class="topbar-divider">|</span>
+      <span>🕐 &nbsp;Mon–Sat: 8:00am – 6:00pm</span>
+    </div>
+    <div class="topbar-right">
+      <!-- Social links — replace href="#" with real URLs -->
+      <a href="#" aria-label="Facebook" class="topbar-social">f</a>
+      <a href="#" aria-label="Twitter"  class="topbar-social">𝕏</a>
+      <a href="#" aria-label="LinkedIn" class="topbar-social">in</a>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       NAVIGATION BAR
+       Sticks to the top as the user scrolls.
+       script.js adds the .scrolled class when page scrolls > 50px.
+       To add a nav link: copy one <a class="nav-link"> and change
+         the href="#section-id" and the link text.
+  ════════════════════════════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-wrap">
+
+      <!-- Logo: links back to the top of the page -->
+      <a href="#home" class="nav-logo">
+        <img src="logo.svg" alt="Degovema Autotech" class="nav-logo-img"/>
+      </a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"     class="nav-link">Home</a>
+        <a href="#about"    class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing"  class="nav-link">Pricing</a>
+        <a href="#process"  class="nav-link">How It Works</a>
+        <a href="#energy"   class="nav-link">Energy Solutions</a>
+        <a href="#faq"      class="nav-link">FAQ</a>
+        <a href="#contact"  class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Right: CTA button + hamburger for mobile -->
+      <div class="nav-cta-wrap">
+        <a href="#contact" class="btn-cta-nav">Get a Quote</a>
+        <!-- Hamburger — three lines, toggled by script.js -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       HERO SECTION
+       The full-height opening screen. Dark industrial style with
+       a diagonal layout and animated grid background.
+       To change headline: edit the text inside <h1>
+       To change sub-copy: edit the <p class="hero-lead"> text
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+
+    <!-- Animated hexagonal grid background (CSS only, visual only) -->
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+
+    <!-- Diagonal colour split overlay -->
+    <div class="hero-split" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+
+      <!-- Left column: main text -->
+      <div class="hero-text">
+        <!-- Eyebrow tag above the headline -->
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          Nigeria's Premier CNG Finance &amp; Energy Integrator
+        </div>
+
+        <!-- Main headline — uses Bebas Neue display font
+             <br> tags control line breaks for desktop; CSS hides them on mobile -->
+        <h1 class="hero-h1">
+          Powering<br/>
+          Nigeria's<br/>
+          <span class="h1-accent">Clean</span><br/>
+          Energy<br/>
+          Future
+        </h1>
+
+        <!-- Supporting paragraph -->
+        <p class="hero-lead">
+          Degovema Autotech delivers professional CNG vehicle conversion with
+          flexible <strong>Buy Now, Pay Later</strong> financing — backed by
+          24/7 bulk gas supply, virtual pipeline distribution, and certified
+          bi-fuel systems trusted by fleets across Nigeria.
+        </p>
+
+        <!-- CTA buttons -->
+        <div class="hero-actions">
+          <a href="#pricing"  class="btn-primary">View Financing Plans</a>
+          <a href="#services" class="btn-outline-light">Explore Services ↓</a>
+        </div>
+
+        <!-- Trust strip: three quick credibility signals -->
+        <div class="hero-trust-row">
+          <div class="trust-chip"><span>✔</span> NASENI Certified</div>
+          <div class="trust-chip"><span>✔</span> 24/7 Gas Supply</div>
+          <div class="trust-chip"><span>✔</span> 60%+ Fuel Savings</div>
+        </div>
+      </div>
+
+      <!-- Right column: glowing stat cards -->
+      <div class="hero-stats">
+
+        <!-- Each .hstat card shows one key metric.
+             To edit: change the .hstat-num and .hstat-label text -->
+        <div class="hstat">
+          <span class="hstat-num">500<sup>+</sup></span>
+          <span class="hstat-label">Vehicles Converted</span>
+        </div>
+        <div class="hstat hstat-accent">
+          <span class="hstat-num">80<sup>%</sup></span>
+          <span class="hstat-label">Max Fuel Savings</span>
+        </div>
+        <div class="hstat">
+          <span class="hstat-num">22<sup>+</sup></span>
+          <span class="hstat-label">States Covered</span>
+        </div>
+        <div class="hstat hstat-dark">
+          <span class="hstat-num">24<sup>/7</sup></span>
+          <span class="hstat-label">Gas Supply</span>
+        </div>
+
+        <!-- Floating badge: key offer at a glance -->
+        <div class="hero-badge">
+          <div class="badge-top">From only</div>
+          <div class="badge-big">30<span>%</span></div>
+          <div class="badge-bot">upfront deposit</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator at the bottom of the hero -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       PARTNERS / AFFILIATES STRIP
+       Scrolling ticker on a dark background.
+       To add a partner: copy one <div class="pt"> and edit text.
+       To remove: delete its <div class="pt"> block.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="partners-strip">
+    <p class="partners-label">Certified Affiliates &amp; Partners</p>
+    <div class="partners-ticker-wrap">
+      <div class="partners-ticker" id="partnersTicker">
+        <!-- Items are duplicated for seamless infinite scroll -->
+        <div class="pt">NIPCO Gas</div>
+        <div class="pt">NITT</div>
+        <div class="pt">NASENI</div>
+        <div class="pt">CreditDirect</div>
+        <div class="pt">Sterling Bank</div>
+        <div class="pt">NNPCL</div>
+        <div class="pt">NGC</div>
+        <div class="pt">Pi-CNG</div>
+        <div class="pt">NMDPRA</div>
+        <div class="pt">Reeksoft</div>
+        <!-- Duplicates for loop -->
+        <div class="pt">NIPCO Gas</div>
+        <div class="pt">NITT</div>
+        <div class="pt">NASENI</div>
+        <div class="pt">CreditDirect</div>
+        <div class="pt">Sterling Bank</div>
+        <div class="pt">NNPCL</div>
+        <div class="pt">NGC</div>
+        <div class="pt">Pi-CNG</div>
+        <div class="pt">NMDPRA</div>
+        <div class="pt">Reeksoft</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       ABOUT SECTION
+       Company overview with four benefit pillars.
+       Inspired by ZTEN's NESI (Nigeria Energy Systems Integrator)
+       positioning and Shema's 24/7 reliability messaging.
+       To edit: change the <p> body text or .about-pillar cards.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+
+      <div class="about-grid">
+
+        <!-- Left: main copy -->
+        <div class="about-copy" data-reveal>
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-h2">
+            Nigeria's Integrated<br/>CNG Energy Partner
+          </h2>
+          <p>
+            Degovema Autotech is a Nigerian-owned alternative energy company
+            specialising in CNG vehicle conversion financing, bulk gas supply,
+            and virtual pipeline distribution. Founded to bridge the gap between
+            Nigeria's vast natural gas reserves and everyday vehicle owners, we
+            combine engineering expertise with flexible finance — so every
+            Nigerian can access clean, affordable energy.
+          </p>
+          <p>
+            We operate across <strong>22+ states</strong>, serving private
+            car owners, ride-hailing drivers, logistics companies, industrial
+            facilities, and government fleets. Whether you need a single
+            bi-fuel conversion or a 500-vehicle fleet programme, Degovema
+            Autotech is your one-stop energy integrator.
+          </p>
+          <!-- Inline stat bar -->
+          <div class="about-stats-row">
+            <div class="a-stat">
+              <strong>10+</strong><span>Years Combined Expertise</span>
+            </div>
+            <div class="a-stat">
+              <strong>22+</strong><span>States Nationwide</span>
+            </div>
+            <div class="a-stat">
+              <strong>500+</strong><span>Vehicles Converted</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary">Talk to Our Team</a>
+        </div>
+
+        <!-- Right: four pillar cards
+             To change a pillar: edit .pillar-icon, h4, and p text -->
+        <div class="about-pillars" data-reveal data-delay="150">
+          <div class="pillar">
+            <div class="pillar-icon">⚡</div>
+            <h4>Energy Integration</h4>
+            <p>We encompass production, planning and operation of energy systems
+            across CNG, LNG, LPG, Bio-Methane and renewable chains.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🔧</div>
+            <h4>Expert Conversion</h4>
+            <p>Certified technicians retrofit diesel and petrol engines to
+            bi-fuel CNG systems — up to 75% gas substitution rate — in as
+            little as 4 hours.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">💳</div>
+            <h4>Flexible Finance</h4>
+            <p>Our Buy Now, Pay Later plans remove the upfront barrier.
+            Pay from 20% deposit and spread the rest over 6–9 months.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🚛</div>
+            <h4>Virtual Pipeline</h4>
+            <p>Distance to national gas pipelines is no longer a barrier.
+            We deliver CNG to industrial premises anywhere in Nigeria
+            via our mobile tube-skid transport system.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       SERVICES SECTION
+       Six service cards in a 3×2 grid.
+       Inspired by Shema Energy's service categories and
+       ZTEN's broad energy portfolio.
+       To add a service: copy a .svc-card block and edit content.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+
+      <div class="section-header-row">
+        <div>
+          <span class="section-tag">What We Do</span>
+          <h2 class="section-h2">End-to-End CNG Solutions</h2>
+        </div>
+        <p class="section-intro-right">
+          From individual car owners to large industrial fleets —
+          Degovema Autotech covers every stage of your CNG journey.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- SERVICE 1: CNG Conversion -->
+        <div class="svc-card" data-reveal>
+          <div class="svc-num">01</div>
+          <div class="svc-icon">🔧</div>
+          <h3>Vehicle Conversion</h3>
+          <p>We retrofit petrol and diesel engines to clean bi-fuel CNG
+          systems. Engines start on conventional fuel then seamlessly
+          introduce CNG — achieving up to 75% gas substitution.</p>
+          <ul class="svc-list">
+            <!-- To add features: copy a <li> tag -->
+            <li>Dedicated or Bi-Fuel (Dual-Fuel) systems</li>
+            <li>Cars, buses, trucks &amp; generators</li>
+            <li>NASENI-certified technicians</li>
+            <li>4–6 hour average turnaround</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Conversion →</a>
+        </div>
+
+        <!-- SERVICE 2: Financing (featured) -->
+        <div class="svc-card svc-featured" data-reveal data-delay="80">
+          <div class="svc-featured-label">Most Popular</div>
+          <div class="svc-num">02</div>
+          <div class="svc-icon">💳</div>
+          <h3>CNG Financing Plans</h3>
+          <p>Convert your vehicle today and pay over time. Our Buy Now,
+          Pay Later model lets you start saving on fuel immediately
+          while spreading the conversion cost over 6–9 months.</p>
+          <ul class="svc-list">
+            <li>20–30% upfront deposit</li>
+            <li>Weekly or monthly repayments</li>
+            <li>Competitive financing rates</li>
+            <li>No collateral for approved applicants</li>
+          </ul>
+          <a href="#pricing" class="svc-link">View Plans →</a>
+        </div>
+
+        <!-- SERVICE 3: Bulk Gas Supply -->
+        <div class="svc-card" data-reveal data-delay="160">
+          <div class="svc-num">03</div>
+          <div class="svc-icon">⛽</div>
+          <h3>Bulk CNG / LNG Supply</h3>
+          <p>Reliable 24/7 bulk delivery of CNG and LNG across Nigeria.
+          Transparent pricing benchmarked to NMDPRA daily rates with
+          a fixed competitive differential.</p>
+          <ul class="svc-list">
+            <li>Contract supply &amp; spot market options</li>
+            <li>Fixed-price &amp; day-deal programmes</li>
+            <li>Daughter station supply</li>
+            <li>24/7 logistics &amp; safety compliance</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get a Quote →</a>
+        </div>
+
+        <!-- SERVICE 4: Virtual Pipeline -->
+        <div class="svc-card" data-reveal data-delay="240">
+          <div class="svc-num">04</div>
+          <div class="svc-icon">🛢️</div>
+          <h3>Virtual Pipeline</h3>
+          <p>No national gas pipeline nearby? No problem. We procure
+          natural gas from NGC and transport CNG to your industrial
+          premises via prime movers and tube skids — at significant
+          cost savings over diesel or petrol.</p>
+          <ul class="svc-list">
+            <li>Processing, transport &amp; distribution</li>
+            <li>Compression unit operation</li>
+            <li>Pressure regulating units on-site</li>
+            <li>Complete value-chain management</li>
+          </ul>
+          <a href="#contact" class="svc-link">Enquire Now →</a>
+        </div>
+
+        <!-- SERVICE 5: Fleet Solutions -->
+        <div class="svc-card" data-reveal data-delay="320">
+          <div class="svc-num">05</div>
+          <div class="svc-icon">🚛</div>
+          <h3>Fleet &amp; Commercial Solutions</h3>
+          <p>Logistics companies, transport unions, and industrial
+          operators can convert entire fleets at reduced per-vehicle
+          cost with a single consolidated repayment plan and a
+          dedicated account manager.</p>
+          <ul class="svc-list">
+            <li>Minimum 5 vehicles — no upper limit</li>
+            <li>Extended 9-month repayment window</li>
+            <li>Volume discount on conversion kits</li>
+            <li>Fleet maintenance partnership</li>
+          </ul>
+          <a href="#contact" class="svc-link">Talk to Sales →</a>
+        </div>
+
+        <!-- SERVICE 6: Bio-Methane / Renewable Gas -->
+        <div class="svc-card" data-reveal data-delay="400">
+          <div class="svc-num">06</div>
+          <div class="svc-icon">🌿</div>
+          <h3>Bio-Methane &amp; Renewable Gas</h3>
+          <p>We design and build bio-digesters on farms and industrial
+          sites, converting organic waste into renewable bio-gas — an
+          independent, sustainable energy source for Nigerian
+          communities, hospitals, and universities.</p>
+          <ul class="svc-list">
+            <li>Bio-digester design &amp; construction</li>
+            <li>Landfill &amp; wastewater gas recovery</li>
+            <li>Bio-methane upgrading to CNG grade</li>
+            <li>Energy independence training</li>
+          </ul>
+          <a href="#contact" class="svc-link">Learn More →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       PRICING / CONVERSION KITS SECTION
+       Three-tier pricing inspired by ZTEN's Basic/Advanced/Premium
+       kit structure, combined with Shema's flexible programme model.
+       To change a price: edit the .price-amt span text.
+       To change features: edit the <li> tags inside .price-features.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+
+      <div class="section-header-center">
+        <span class="section-tag">Conversion Kits &amp; Plans</span>
+        <h2 class="section-h2">Transparent, Upfront Pricing</h2>
+        <p class="section-sub">
+          All prices include full kit installation, post-conversion safety
+          inspection, and a conversion certificate. Financing available on all tiers.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- TIER 1: Basic -->
+        <div class="price-card" data-reveal>
+          <div class="price-tier">Basic</div>
+          <div class="price-vehicle">Standard Cars</div>
+          <div class="price-amt">₦1,580,000</div>
+          <div class="price-note">per vehicle</div>
+          <div class="price-specs">
+            <!-- Kit technical specs — edit as needed -->
+            <div class="spec"><span>Tank Size</span><strong>30 Litres CNG</strong></div>
+            <div class="spec"><span>Install Time</span><strong>~4 Hours</strong></div>
+            <div class="spec"><span>Fuel Type</span><strong>Bi-Fuel</strong></div>
+          </div>
+          <ul class="price-features">
+            <li>Standard CNG conversion kit</li>
+            <li>Bi-fuel (CNG + Petrol) capability</li>
+            <li>Post-install inspection &amp; cert</li>
+            <li>6-month warranty on parts</li>
+            <li class="feat-dim">Priority service slot</li>
+          </ul>
+          <!-- Financing note -->
+          <p class="price-finance">Finance from <strong>30% upfront</strong></p>
+          <a href="#contact" class="btn-price">Apply — Basic</a>
+        </div>
+
+        <!-- TIER 2: Advanced (highlighted) -->
+        <div class="price-card price-featured" data-reveal data-delay="120">
+          <div class="price-best-badge">Best Value</div>
+          <div class="price-tier">Advanced</div>
+          <div class="price-vehicle">SUVs &amp; Pickup Trucks</div>
+          <div class="price-amt">₦2,580,000</div>
+          <div class="price-note">per vehicle</div>
+          <div class="price-specs">
+            <div class="spec"><span>Tank Size</span><strong>40 Litres CNG</strong></div>
+            <div class="spec"><span>Install Time</span><strong>~5 Hours</strong></div>
+            <div class="spec"><span>Fuel Type</span><strong>Bi-Fuel</strong></div>
+          </div>
+          <ul class="price-features">
+            <li>Advanced CNG kit — higher capacity</li>
+            <li>Bi-fuel + auto gas-switching</li>
+            <li>Priority inspection &amp; cert</li>
+            <li>12-month warranty on parts</li>
+            <li>3-month maintenance follow-up</li>
+          </ul>
+          <p class="price-finance">Finance from <strong>25% upfront</strong></p>
+          <a href="#contact" class="btn-price-featured">Apply — Advanced</a>
+        </div>
+
+        <!-- TIER 3: Premium -->
+        <div class="price-card" data-reveal data-delay="240">
+          <div class="price-tier">Premium</div>
+          <div class="price-vehicle">Luxury Vehicles &amp; Buses</div>
+          <div class="price-amt">₦2,950,000</div>
+          <div class="price-note">per vehicle</div>
+          <div class="price-specs">
+            <div class="spec"><span>Tank Size</span><strong>60 Litres CNG</strong></div>
+            <div class="spec"><span>Install Time</span><strong>~6 Hours</strong></div>
+            <div class="spec"><span>Fuel Type</span><strong>Bi-Fuel</strong></div>
+          </div>
+          <ul class="price-features">
+            <li>Premium high-capacity CNG kit</li>
+            <li>Advanced auto gas-switching ECU</li>
+            <li>Priority same-day inspection</li>
+            <li>12-month comprehensive warranty</li>
+            <li>6-month maintenance programme</li>
+          </ul>
+          <p class="price-finance">Finance from <strong>20% upfront</strong></p>
+          <a href="#contact" class="btn-price">Apply — Premium</a>
+        </div>
+
+      </div>
+
+      <!-- Commercial/fleet callout bar below pricing grid -->
+      <div class="fleet-bar" data-reveal>
+        <div class="fleet-bar-text">
+          <strong>Running a fleet of 5+ vehicles?</strong>
+          <span>Our Commercial Plan offers bulk discounts, a 9-month repayment
+          window, and a dedicated account manager — all in a single contract.</span>
+        </div>
+        <a href="#contact" class="btn-primary">Get Fleet Quote</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       HOW IT WORKS — PROCESS SECTION
+       Six-step process inspired by ZTEN's project intake workflow.
+       To edit a step: change the .step-num, .step-title, and <p>.
+       To add a step: copy a .process-step block.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="process" id="process">
+    <div class="container">
+
+      <div class="section-header-center">
+        <span class="section-tag">The Process</span>
+        <h2 class="section-h2">From Request to Road — 6 Steps</h2>
+      </div>
+
+      <div class="process-track">
+
+        <!-- Step 1 -->
+        <div class="process-step" data-reveal>
+          <div class="step-circle">
+            <span class="step-num">01</span>
+          </div>
+          <div class="step-body">
+            <h4 class="step-title">Send a Request</h4>
+            <p>Describe your requirements — individual or fleet, vehicle type,
+            preferred payment plan, and your location.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="process-step" data-reveal data-delay="100">
+          <div class="step-circle">
+            <span class="step-num">02</span>
+          </div>
+          <div class="step-body">
+            <h4 class="step-title">Eligibility &amp; Assessment</h4>
+            <p>Our engineers assess your vehicle, confirm CNG suitability,
+            and evaluate your energy consumption needs within 24–48 hours.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="process-step" data-reveal data-delay="200">
+          <div class="step-circle">
+            <span class="step-num">03</span>
+          </div>
+          <div class="step-body">
+            <h4 class="step-title">Approve Budget</h4>
+            <p>We provide a detailed quote and financing schedule — fully
+            transparent with no hidden charges. You approve before we proceed.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="process-step" data-reveal data-delay="300">
+          <div class="step-circle">
+            <span class="step-num">04</span>
+          </div>
+          <div class="step-body">
+            <h4 class="step-title">Start Conversion</h4>
+            <p>Drop your vehicle at one of our certified partner centres.
+            Certified technicians install and calibrate your CNG kit within
+            4–6 hours.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="process-step" data-reveal data-delay="400">
+          <div class="step-circle">
+            <span class="step-num">05</span>
+          </div>
+          <div class="step-body">
+            <h4 class="step-title">Commissioning</h4>
+            <p>Final safety check, pressure testing, and road test. You
+            receive your conversion certificate and are briefed on refuelling
+            and system use.</p>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="process-step" data-reveal data-delay="500">
+          <div class="step-circle">
+            <span class="step-num">06</span>
+          </div>
+          <div class="step-body">
+            <h4 class="step-title">Drive &amp; Save</h4>
+            <p>Hit the road on cleaner, cheaper CNG. Your repayment plan
+            begins — and in most cases, fuel savings alone cover your
+            instalments.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       ENERGY SOLUTIONS (DEEP TECH SECTION)
+       Inspired by ZTEN's Virtual Pipeline and Shema's gas programmes.
+       Two featured solution blocks + a technical explainer.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="energy" id="energy">
+    <div class="container">
+
+      <div class="section-header-center">
+        <span class="section-tag">Energy Solutions</span>
+        <h2 class="section-h2">Beyond Conversion — Full Gas Integration</h2>
+        <p class="section-sub">
+          Degovema Autotech operates as a Nigeria Energy Systems Integrator (NESI) —
+          connecting production, planning, and delivery of gas energy across CNG,
+          LNG, LPG, and Bio-Methane chains nationwide.
+        </p>
+      </div>
+
+      <!-- Two large feature blocks side by side -->
+      <div class="energy-duo">
+
+        <!-- Block A: Virtual Pipeline -->
+        <div class="energy-block eb-dark" data-reveal>
+          <div class="eb-tag">For Industry &amp; Factories</div>
+          <h3>Virtual Pipeline Distribution</h3>
+          <p>
+            Distance to the national gas grid is no longer a barrier.
+            Our virtual pipeline uses prime movers and tube-skid tankers
+            to deliver compressed natural gas directly to your industrial
+            premises — anywhere in Nigeria — at costs far below running
+            on diesel or petrol generators.
+          </p>
+          <div class="eb-metrics">
+            <div class="ebm"><strong>50–60%</strong><span>Cost vs Diesel</span></div>
+            <div class="ebm"><strong>24/7</strong><span>Reliable Supply</span></div>
+            <div class="ebm"><strong>Any</strong><span>Location Served</span></div>
+          </div>
+          <a href="#contact" class="btn-primary">Enquire — Virtual Pipeline</a>
+        </div>
+
+        <!-- Block B: Bulk Supply Programmes -->
+        <div class="energy-block eb-light" data-reveal data-delay="150">
+          <div class="eb-tag eb-tag-light">For Fleets &amp; Stations</div>
+          <h3>Flexible Gas Supply Programmes</h3>
+          <p>
+            We source CNG, LPG, and LNG supply from allocation contracts with
+            multiple mother stations. Pricing is benchmarked to daily NMDPRA
+            regulated rates — fully transparent with a fixed competitive
+            differential. Choose the programme that fits your operations.
+          </p>
+          <!-- Four programme types -->
+          <div class="eb-programmes">
+            <!-- To add/edit programmes: copy a .prog item -->
+            <div class="prog">
+              <span class="prog-icon">📄</span>
+              <div>
+                <strong>Contract Supply</strong>
+                <p>Fixed-price, long-term gas supply agreement for
+                stable, predictable energy costs.</p>
+              </div>
+            </div>
+            <div class="prog">
+              <span class="prog-icon">📅</span>
+              <div>
+                <strong>Day Deals</strong>
+                <p>Flexible spot-market supply for customers without a
+                long-term contract — available daily.</p>
+              </div>
+            </div>
+            <div class="prog">
+              <span class="prog-icon">🏗️</span>
+              <div>
+                <strong>Daughter Station Supply</strong>
+                <p>Reliable CNG delivery for operators running CNG
+                daughter refuelling stations.</p>
+              </div>
+            </div>
+            <div class="prog">
+              <span class="prog-icon">🚨</span>
+              <div>
+                <strong>Emergency Services</strong>
+                <p>Specialised 24/7 CNG solutions for Army, Navy,
+                Airforce, Police, and hospitals.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-outline-dark">Get a Supply Quote</a>
+        </div>
+
+      </div>
+
+      <!-- Technical explainer: how bi-fuel conversion works -->
+      <div class="tech-explainer" data-reveal>
+        <div class="te-label">Technical Overview</div>
+        <h3>How the Bi-Fuel System Works</h3>
+        <div class="te-steps">
+          <!-- Each .te-step is one phase of the dual-fuel process -->
+          <div class="te-step">
+            <div class="te-step-num">A</div>
+            <div>
+              <strong>Cold Start on Diesel/Petrol</strong>
+              <p>The engine starts conventionally on 100% diesel or petrol
+              fuel, as it would without conversion.</p>
+            </div>
+          </div>
+          <div class="te-arrow">→</div>
+          <div class="te-step">
+            <div class="te-step-num">B</div>
+            <div>
+              <strong>Gas Introduction</strong>
+              <p>As the engine reaches operating temperature, CNG is
+              introduced alongside intake air at low pressure — up to
+              50% gas substitution in most engines.</p>
+            </div>
+          </div>
+          <div class="te-arrow">→</div>
+          <div class="te-step">
+            <div class="te-step-num">C</div>
+            <div>
+              <strong>75% CNG Mode</strong>
+              <p>In optimised diesel engines, substitution can reach
+              75% CNG / 25% diesel — delivering maximum fuel savings
+              with no compromise on power or reliability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       TESTIMONIALS SECTION
+       Customer quotes in a staggered grid layout.
+       To add a review: copy a .tcard block and edit its content.
+       To remove: delete the .tcard block.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="testimonials">
+    <div class="container">
+
+      <div class="section-header-center">
+        <span class="section-tag">Client Testimonials</span>
+        <h2 class="section-h2">What Our Customers Say</h2>
+      </div>
+
+      <div class="tgrid">
+
+        <!-- To edit: change the quote text, name, and role -->
+        <div class="tcard" data-reveal>
+          <div class="tcard-stars">★★★★★</div>
+          <p>"Since we changed fuel to CNG, vehicle servicing costs have dropped
+          significantly and we no longer search all over Lagos for diesel. Degovema's
+          team is friendly, professional, and there is no CNG problem they could
+          not solve."</p>
+          <div class="tcard-foot">
+            <div class="tcard-av">I</div>
+            <div><strong>Ifatoki A.</strong><span>Fleet Manager, Lagos</span></div>
+          </div>
+        </div>
+
+        <div class="tcard tcard-lit" data-reveal data-delay="100">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"Thanks to Degovema's financial package and competitive pricing,
+          our fleet operation is saving over 20% on fuel — which is extremely
+          important in our line of business. We have never run into an issue
+          they could not solve swiftly."</p>
+          <div class="tcard-foot">
+            <div class="tcard-av">A</div>
+            <div><strong>Ajala A.</strong><span>Transport Business Owner</span></div>
+          </div>
+        </div>
+
+        <div class="tcard" data-reveal data-delay="200">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"The Buy Now, Pay Later plan was the deciding factor for me.
+          I converted my Hilux in one day. My fuel bill dropped by nearly
+          ₦120,000 a month — the instalments paid for themselves within
+          the first three months."</p>
+          <div class="tcard-foot">
+            <div class="tcard-av">K</div>
+            <div><strong>Kemi O.</strong><span>Logistics Owner, Abuja</span></div>
+          </div>
+        </div>
+
+        <div class="tcard tcard-accent" data-reveal data-delay="100">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"We converted eight vehicles under the Commercial Plan. The virtual
+          pipeline service is outstanding — CNG delivered directly to our depot,
+          no pipeline needed. Degovema is truly a one-stop energy partner."</p>
+          <div class="tcard-foot">
+            <div class="tcard-av">C</div>
+            <div><strong>Chinedu E.</strong><span>Depot Manager, Enugu</span></div>
+          </div>
+        </div>
+
+        <div class="tcard" data-reveal data-delay="200">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"The staff always give us excellent, attentive service. As a
+          Bolt driver, the fuel savings alone cover my monthly repayment
+          with money to spare. I now recommend CNG to every driver I know."</p>
+          <div class="tcard-foot">
+            <div class="tcard-av">F</div>
+            <div><strong>Fatima Y.</strong><span>Bolt Driver, Kano</span></div>
+          </div>
+        </div>
+
+        <div class="tcard tcard-lit" data-reveal data-delay="300">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"The gas supply programme is exactly what our factory needed.
+          Fixed pricing, 24/7 delivery, and a team that understands industrial
+          energy needs. We have eliminated all diesel generator downtime."</p>
+          <div class="tcard-foot">
+            <div class="tcard-av">N</div>
+            <div><strong>Ngozi M.</strong><span>Factory Operations Lead, Ogun</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       FAQ SECTION
+       Accordion: click a question to expand the answer.
+       Toggle logic is in script.js — the toggleFaq() function.
+       To add a question: copy a .faq-item block and edit it.
+       To remove: delete its .faq-item block.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="container faq-layout">
+
+      <!-- Left: sticky label column -->
+      <div class="faq-intro" data-reveal>
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-h2">Common Questions</h2>
+        <p>
+          Can't find your answer here?
+          <a href="#contact" class="inline-link">Contact our team</a> —
+          we respond within 24 hours.
+        </p>
+        <!-- Quick-contact chips -->
+        <div class="faq-contact-chips">
+          <a href="tel:+2349016551024" class="faq-chip">📞 Call Us</a>
+          <a href="https://wa.me/2349016551024" class="faq-chip">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Right: accordion items -->
+      <div class="faq-items">
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What is a bi-fuel / dual-fuel CNG system?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            A bi-fuel system allows your vehicle to run on both CNG and petrol
+            (or diesel). The engine starts on conventional fuel, then introduces
+            CNG as it warms up — achieving up to 75% gas substitution on
+            optimised engines. If CNG runs low, your vehicle switches back to
+            petrol automatically so you are never stranded.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How much can I really save switching to CNG?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            Based on current NMDPRA pricing, CNG costs 40–63% less per
+            kilometre than PMS (petrol). For a driver covering 200km per day,
+            monthly fuel savings can exceed ₦150,000 — meaning most customers
+            fully recover their conversion cost within 2–4 months. Fleet
+            operators typically see 20–60% reduction in total fuel expenditure.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Can any vehicle be converted to CNG?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            Most petrol-engine and diesel vehicles can be converted — including
+            cars, SUVs, Danfo buses, Keke NAPEP tricycles, commercial trucks,
+            and stationary generators. Your vehicle first undergoes a free
+            eligibility inspection. Heavily modified or very old engines may
+            require pre-conversion servicing.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How does the Buy Now, Pay Later financing work?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            Simple: pay a deposit (20–30% depending on your chosen tier),
+            drive your converted vehicle home the same or next day, and repay
+            the remaining balance in weekly or monthly instalments over
+            6–9 months. We partner with CreditDirect and Sterling Bank for
+            financing. No collateral is required for most approved applicants.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What is the Virtual Pipeline service?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            Our virtual pipeline uses specialised prime-mover trucks carrying
+            pressurised tube skids to deliver CNG directly to industrial
+            premises — factories, hospitals, logistics depots — that are not
+            connected to Nigeria's national gas pipeline network. We handle
+            everything: gas procurement from NGC, transport, and on-site
+            pressure regulation.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Is CNG safe? What if there is a leak?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            CNG is among the safest vehicle fuels available. Our tanks are
+            pressure-tested to withstand extreme impact and temperature
+            conditions, and meet Nigeria Fire Regulation and EU Safety
+            Standards. Unlike petrol, CNG is lighter than air — a leak
+            disperses rapidly upward and does not pool or ignite. CNG
+            has a very narrow flammability range (5–15% concentration
+            in air) compared to petrol.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How do I find a CNG refuelling station near me?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            Nigeria's CNG refuelling network is expanding rapidly under the
+            Presidential Initiative on CNG (Pi-CNG). NNPCL and NIPCO Gas are
+            deploying 35+ stations nationally. All Degovema customers receive
+            access to our station locator tool and are briefed on the nearest
+            available refuelling points at the time of conversion.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Do you serve states outside Abuja and Lagos?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-ans">
+            Yes. Degovema Autotech operates from certified partner centres
+            across 22+ states, including Kano, Port Harcourt, Enugu, Ibadan,
+            Kaduna, Benin City, and more. Our virtual pipeline and bulk supply
+            services cover the entire country. Contact us to confirm coverage
+            in your specific state or city.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       CONTACT SECTION
+       Contact details on the left, form on the right.
+       Form submission is handled in script.js — handleSubmit().
+       To add/change contact info: edit the .cinfo-item blocks.
+       To connect to a real backend: see the SETUP-GUIDE.txt.
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container contact-layout">
+
+      <!-- Left: contact information -->
+      <div class="contact-info" data-reveal>
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-h2">Ready to Switch to CNG?</h2>
+        <p>
+          Our team is available Monday–Saturday, 8am–6pm. Online enquiries
+          are responded to within 24 hours. For urgent supply or breakdown
+          support, use our 24/7 WhatsApp line.
+        </p>
+
+        <!-- Contact detail items. To change: edit icon, label, value -->
+        <div class="cinfo-list">
+          <div class="cinfo-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong>Phone / 24hr WhatsApp</strong>
+              <a href="tel:+2349016551024">+234 901 655 1024</a>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:info@degovemaautotech.ng">info@degovemaautotech.ng</a>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong>Head Office — Abuja</strong>
+              <p>LF2 Loko 10 Stores, Opp. Fafu Reliable Homes,
+              Lokogoma, Abuja, FCT</p>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong>Branch Office — Abuja</strong>
+              <p>Suite 5A, Dalsis Plaza, Gudaba, Kuje, Abuja, FCT</p>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <span class="ci-icon">🕐</span>
+            <div>
+              <strong>Office Hours</strong>
+              <p>Mon–Sat: 8:00am – 6:00pm</p>
+              <p>Gas supply &amp; emergency: 24/7</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social media links — replace href="#" with real profile URLs -->
+        <div class="social-row">
+          <a href="#" class="soc-btn" aria-label="Facebook">f</a>
+          <a href="#" class="soc-btn" aria-label="Twitter/X">𝕏</a>
+          <a href="#" class="soc-btn" aria-label="Instagram">▣</a>
+          <a href="#" class="soc-btn" aria-label="LinkedIn">in</a>
+          <a href="#" class="soc-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <!-- Right: contact form -->
+      <div class="contact-form-box" data-reveal data-delay="150">
+        <!-- onsubmit calls handleSubmit() in script.js -->
+        <form class="cform" id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+          <h3>Send Us a Message</h3>
+          <p class="cform-sub">We'll get back to you within 24–48 hours.</p>
+
+          <!-- Two-column row -->
+          <div class="cform-row">
+            <div class="cform-group">
+              <label for="fname">Full Name *</label>
+              <input type="text" id="fname" placeholder="e.g. Amaka Okafor" required/>
+            </div>
+            <div class="cform-group">
+              <label for="fphone">Phone / WhatsApp *</label>
+              <input type="tel" id="fphone" placeholder="e.g. 0801 234 5678" required/>
+            </div>
+          </div>
+
+          <div class="cform-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="you@example.com"/>
+          </div>
+
+          <!-- Dropdown select. To add/remove options: edit the <option> tags -->
+          <div class="cform-group">
+            <label for="fservice">I Am Interested In</label>
+            <select id="fservice">
+              <option value="">— Select a service —</option>
+              <option value="basic">Basic Conversion Kit (Standard Car)</option>
+              <option value="advanced">Advanced Kit (SUV / Pickup)</option>
+              <option value="premium">Premium Kit (Luxury / Bus)</option>
+              <option value="fleet">Fleet / Commercial Plan (5+ vehicles)</option>
+              <option value="bulk">Bulk CNG / LNG Supply</option>
+              <option value="virtual">Virtual Pipeline Service</option>
+              <option value="biomethane">Bio-Methane / Renewable Gas</option>
+              <option value="info">Just want more information</option>
+            </select>
+          </div>
+
+          <div class="cform-group">
+            <label for="fstate">Your State</label>
+            <select id="fstate">
+              <option value="">— Select your state —</option>
+              <option>Abuja (FCT)</option><option>Lagos</option>
+              <option>Kano</option><option>Rivers</option>
+              <option>Oyo</option><option>Enugu</option>
+              <option>Kaduna</option><option>Ogun</option>
+              <option>Edo</option><option>Kwara</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="cform-group">
+            <label for="fmessage">Your Message</label>
+            <textarea id="fmessage" rows="4"
+              placeholder="Tell us about your vehicle, fleet size, or energy needs..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full-w" id="submitBtn">
+            Send Message →
+          </button>
+
+          <!-- Success message — revealed by script.js on submit -->
+          <div class="cform-success" id="formSuccess">
+            ✅ Message received! Our team will be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       FOOTER
+       Four-column layout: brand, links, services, contact.
+       Copyright year is auto-updated by script.js.
+       To add a footer link: copy an <a> in the relevant column.
+  ════════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <!-- Column 1: Brand & tagline -->
+      <div class="footer-brand">
+        <!-- filter: brightness(0) invert(1) makes the logo white on dark bg -->
+        <img src="logo.svg" alt="Degovema Autotech" class="footer-logo"/>
+        <p>
+          Empowering Nigeria's clean energy transition — one vehicle,
+          one factory, one community at a time.
+        </p>
+        <!-- Certification badges -->
+        <div class="footer-badges">
+          <span>🏅 NASENI Certified</span>
+          <span>🛡️ EU Safety Standards</span>
+          <span>📋 NMDPRA Compliant</span>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick navigation links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#pricing">Pricing &amp; Kits</a>
+        <a href="#process">How It Works</a>
+        <a href="#energy">Energy Solutions</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!-- Column 3: Service links -->
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <a href="#services">Vehicle Conversion</a>
+        <a href="#pricing">CNG Financing Plans</a>
+        <a href="#services">Bulk CNG / LNG Supply</a>
+        <a href="#energy">Virtual Pipeline</a>
+        <a href="#services">Fleet Solutions</a>
+        <a href="#services">Bio-Methane</a>
+        <a href="#contact">Free Eligibility Check</a>
+      </div>
+
+      <!-- Column 4: Contact summary -->
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>📞 <a href="tel:+2349016551024">+234 901 655 1024</a></p>
+        <p>✉️ <a href="mailto:info@degovemaautotech.ng">info@degovemaautotech.ng</a></p>
+        <p>📍 Lokogoma, Abuja, FCT</p>
+        <p>📍 Kuje, Abuja, FCT</p>
+        <!-- Social links in footer -->
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter/X">𝕏</a>
+          <a href="#" aria-label="Instagram">▣</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar: copyright + legal links -->
+    <div class="footer-bottom">
+      <p>
+        Copyright © <span id="copyrightYear"></span>
+        Degovema Autotech Limited. All Rights Reserved.
+      </p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ════════════════════════════════════════════════════════════
+       BACK TO TOP BUTTON
+       Floats at bottom-right. Appears after 400px of scrolling.
+       Controlled entirely by script.js.
+  ════════════════════════════════════════════════════════════════ -->
+  <button class="back-top" id="backTop" onclick="scrollToTop()" aria-label="Back to top">
+    ↑
+  </button>
+
+
+  <!-- Load JavaScript last (improves page load speed) -->
+  <script src="script.js"></script>
+
+</body>
+</html>

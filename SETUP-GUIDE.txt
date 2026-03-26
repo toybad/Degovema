@@ -1,0 +1,213 @@
+================================================================
+  DEGOVEMA AUTOTECH — VS Code Setup & Editing Guide
+================================================================
+
+FILES IN THIS PACKAGE (keep all 4 in the SAME folder):
+  index.html      → All website content & structure
+  style.css       → All visual design (colors, fonts, layout)
+  script.js       → All interactive features
+  logo.svg        → Degovema Autotech vector logo
+
+================================================================
+  STEP 1 — INSTALL VS CODE
+================================================================
+→ Download from: https://code.visualstudio.com
+→ Install for Windows, Mac, or Linux
+
+================================================================
+  STEP 2 — CREATE YOUR FOLDER
+================================================================
+1. On your Desktop (or anywhere), create a new folder:
+     degovema-autotech/
+2. Move ALL 4 files into that folder:
+     degovema-autotech/
+     ├── index.html
+     ├── style.css
+     ├── script.js
+     └── logo.svg
+
+   ⚠️ ALL 4 FILES MUST BE IN THE SAME FOLDER.
+   If logo.svg is missing, you'll see a broken image in the
+   navbar and footer.
+
+================================================================
+  STEP 3 — OPEN IN VS CODE
+================================================================
+1. Open VS Code
+2. Click: File → Open Folder...
+3. Navigate to degovema-autotech/ and click Open
+4. All 4 files appear in the left-hand Explorer panel
+
+================================================================
+  STEP 4 — INSTALL LIVE SERVER EXTENSION
+================================================================
+This lets you preview the website in real time as you edit.
+
+1. Click the Extensions icon (4-block icon) in the left sidebar
+   OR press: Ctrl+Shift+X (Windows) / Cmd+Shift+X (Mac)
+2. Search: Live Server
+3. Install "Live Server" by Ritwick Dey
+4. After installing, click index.html in the sidebar
+5. Click "Go Live" at the bottom-right of VS Code
+
+→ Your browser opens automatically with the Degovema Autotech site!
+→ Every time you save a file (Ctrl+S), the browser refreshes.
+
+================================================================
+  HOW TO EDIT — QUICK REFERENCE
+================================================================
+
+CHANGING THE COMPANY NAME
+  → Open index.html
+  → Press Ctrl+F, search "Degovema Autotech"
+  → Replace all instances with your new name
+  → Also update the <title> tag near the top of the file
+
+CHANGING COLORS (rebrand in under 5 minutes)
+  → Open style.css
+  → Go to Section 1: CSS VARIABLES (very top of the file)
+  → Key variables to change:
+      --teal:   #00c6a7   ← Main brand colour (buttons, highlights)
+      --amber:  #f5a623   ← Accent colour (badges, stars)
+      --ink:    #0b0f0e   ← Background dark colour
+
+CHANGING FONTS
+  → Open style.css → find --font-display and --font-body
+  → Open index.html → find the Google Fonts <link> in <head>
+  → Both must match — update names in both places
+  → Browse fonts at: https://fonts.google.com
+
+CHANGING THE LOGO
+  Option A: Open logo.svg in Inkscape, Figma, or Illustrator
+            and edit the shapes/text directly
+  Option B: Replace logo.svg with your own file
+            (keep the same filename: logo.svg)
+  Option C: Change logo size in style.css → find:
+              .nav-logo-img { height: 42px; }
+            and change 42px to whatever size you want
+
+CHANGING PHONE NUMBER
+  → Search index.html for "+234 901 655 1024" and replace
+  → Also update the href="tel:+2349016551024" attribute
+  → Do the same in the WhatsApp link: href="https://wa.me/2349016551024"
+
+CHANGING EMAIL ADDRESS
+  → Search for "info@degovemaautotech.ng" and replace all instances
+
+CHANGING PRICING
+  → In index.html, find the <!-- PRICING --> section
+  → Edit the ₦ amounts inside .price-amt elements:
+      <div class="price-amt">₦1,580,000</div>
+  → Update the .price-vehicle, .price-specs, and .price-features
+    content for each tier
+
+ADDING/REMOVING NAV LINKS
+  → In index.html, find <nav class="nav-links">
+  → Copy or delete <a href="#section-id" class="nav-link"> tags
+  → Make sure the href matches an existing section id=""
+
+ADDING REAL IMAGES TO THE SITE
+  1. Copy your image files into the degovema-autotech/ folder
+  2. In index.html, find placeholder <div class="blog-thumb-*">
+     or any section where you want an image
+  3. Replace with: <img src="your-image.jpg" alt="description"/>
+  4. In style.css, add: .your-image { width: 100%; object-fit: cover; }
+
+ADDING/EDITING TESTIMONIALS
+  → In index.html, find the <!-- TESTIMONIALS --> section
+  → Each .tcard block is one testimonial
+  → Copy a block to add more, delete to remove
+  → Edit the quote text, name, and role
+
+ADDING/EDITING FAQ QUESTIONS
+  → In index.html, find the <!-- FAQ --> section
+  → Each .faq-item block is one question/answer pair
+  → Copy a block to add more
+  → The onclick="toggleFaq(this)" handles the expand/collapse
+    automatically — no JS changes needed
+
+EDITING THE PROCESS STEPS
+  → In index.html, find the <!-- PROCESS --> section
+  → Edit .step-num, .step-title, and <p> inside each .process-step
+  → To add steps: copy a .process-step block
+  → To remove: delete a .process-step block
+
+================================================================
+  CONNECTING THE CONTACT FORM TO REAL EMAIL
+================================================================
+
+Option A — Formspree (Free, No Backend Needed):
+  1. Go to https://formspree.io → Sign up free
+  2. Create a new form → Copy your Form ID (e.g. xpwzabcd)
+  3. In index.html, find:
+       <form class="cform" id="contactForm" onsubmit="handleSubmit(event)">
+  4. Replace the opening tag with:
+       <form class="cform" id="contactForm"
+             action="https://formspree.io/f/YOUR_FORM_ID"
+             method="POST">
+  5. Remove the onsubmit attribute
+  6. Done — Formspree emails you every submission for free
+
+Option B — EmailJS (Free tier: 200 emails/month):
+  → See: https://www.emailjs.com/docs/
+
+Option C — WhatsApp redirect (simplest):
+  In script.js, replace the setTimeout block in handleSubmit()
+  with:
+    const phone = '2349016551024';
+    const msg   = encodeURIComponent('Hello, I want to enquire about CNG conversion');
+    window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+
+================================================================
+  PUBLISHING YOUR WEBSITE ONLINE (FREE)
+================================================================
+
+Option A — Netlify (Easiest):
+  1. Go to https://netlify.com → Create free account
+  2. Drag and drop your degovema-autotech/ folder
+     directly onto the Netlify dashboard
+  3. Your site goes live in seconds!
+  4. Custom domain (e.g. degovemaautotech.ng):
+     → Buy from: https://whogohost.com or https://qservers.net
+     → Connect in Netlify → Domain Settings
+
+Option B — GitHub Pages (Free):
+  1. Create account at https://github.com
+  2. New Repository → Upload your 4 files
+  3. Settings → Pages → Branch: main → Save
+  4. Live at: https://yourusername.github.io/repo-name
+
+================================================================
+  USEFUL VS CODE SHORTCUTS
+================================================================
+  Ctrl+S           → Save file (triggers Live Server refresh)
+  Ctrl+F           → Find text in current file
+  Ctrl+H           → Find & Replace in current file
+  Ctrl+Shift+F     → Find text across ALL files in folder
+  Ctrl+Z           → Undo last change
+  Ctrl+/           → Toggle comment on selected line
+  Alt+Shift+F      → Auto-format (tidy up indentation)
+  F12              → In browser: open DevTools (inspect elements)
+
+================================================================
+  TROUBLESHOOTING
+================================================================
+  Problem: Logo not showing
+  Fix: Make sure logo.svg is in the SAME folder as index.html
+
+  Problem: Styles not loading
+  Fix: Make sure style.css is in the SAME folder as index.html
+
+  Problem: Animations not working
+  Fix: Make sure script.js is in the SAME folder as index.html
+
+  Problem: Font looks different than expected
+  Fix: Check your internet connection — Google Fonts requires
+       an internet connection to load
+
+  Problem: Changes not showing in browser
+  Fix: Press Ctrl+Shift+R (hard refresh) to clear browser cache
+
+================================================================
+  Good luck with Degovema Autotech! 🚗⛽🇳🇬
+================================================================
